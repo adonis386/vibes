@@ -1,0 +1,651 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vibes Agency - Desarrollo de Software & Marketing Digital</title>
+    <meta name="description"
+        content="Vibes Agency ofrece servicios de community management, branding, diseño, desarrollo de software, aplicaciones y automatizaciones CRM para impulsar tu negocio.">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Vibes Agency - Desarrollo de Software & Marketing Digital">
+    <meta property="og:description"
+        content="Transformamos ideas en realidad digital. Community management, branding, desarrollo de software y automatizaciones CRM.">
+    <meta property="og:image" content="img/logo_graywhite-Photoroom.png">
+    <meta property="og:url" content="https://vibesagency.com">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Vibes Agency - Desarrollo de Software & Marketing Digital">
+    <meta property="twitter:description"
+        content="Transformamos ideas en realidad digital. Community management, branding, desarrollo de software y automatizaciones CRM.">
+    <meta property="twitter:image" content="img/logo_graywhite-Photoroom.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="img/logo_graywhite-Photoroom.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <img src="img/logo_graywhite-Photoroom.png" alt="Vibes Agency Logo" class="logo-img">
+            </div>
+            <div class="nav-menu" id="navMenu">
+                <a href="#hero" class="nav-link">Inicio</a>
+                <a href="#services" class="nav-link">Servicios</a>
+                <a href="#features" class="nav-link">¿Por qué nosotros?</a>
+                <a href="#contact" class="nav-link cta-nav">Contactar</a>
+            </div>
+            <button class="mobile-toggle" id="mobileToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <section class="hero" id="hero">
+        <div class="hero-background">
+            <div class="gradient-orb orb-1"></div>
+            <div class="gradient-orb orb-2"></div>
+            <div class="gradient-orb orb-3"></div>
+        </div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span class="badge-dot"></span>
+                    Transformamos ideas en realidad digital
+                </div>
+                <h1 class="hero-title">
+                    Creamos <span class="gradient-text">experiencias digitales</span> que impulsan tu marca
+                </h1>
+                <p class="hero-description">
+                    Somos Vibes Agency, tu socio estratégico en marketing digital y desarrollo de software. Combinamos
+                    creatividad, tecnología y estrategia para llevar tu negocio al siguiente nivel.
+                </p>
+                <div class="hero-cta">
+                    <a href="#contact" class="btn btn-primary">
+                        Comenzar proyecto
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                    <a href="#services" class="btn btn-secondary">Ver servicios</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">150+</div>
+                        <div class="stat-label">Proyectos completados</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">98%</div>
+                        <div class="stat-label">Satisfacción del cliente</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">5+</div>
+                        <div class="stat-label">Años de experiencia</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="floating-card card-1">
+                    <div class="card-icon"><i data-lucide="gem" class="lucide-icon"></i></div>
+                    <div class="card-text">Premium Branding</div>
+                </div>
+                <div class="floating-card card-2">
+                    <div class="card-icon"><i data-lucide="zap" class="lucide-icon"></i></div>
+                    <div class="card-text">Fast Development</div>
+                </div>
+                <div class="floating-card card-3">
+                    <div class="card-icon"><i data-lucide="rocket" class="lucide-icon"></i></div>
+                    <div class="card-text">Growth Marketing</div>
+                </div>
+                <div class="hero-shape"></div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+        </div>
+    </section>
+
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Nuestros Servicios</span>
+                <h2 class="section-title">Soluciones completas para tu <span class="gradient-text">éxito digital</span>
+                </h2>
+                <p class="section-description">
+                    Ofrecemos un ecosistema completo de servicios diseñados para potenciar tu presencia digital y
+                    automatizar tu negocio.
+                </p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M17 20H22V18C22 16.3431 20.6569 15 19 15C18.0444 15 17.1931 15.4468 16.6438 16.1429M17 20H7M17 20V18C17 17.3438 16.8736 16.717 16.6438 16.1429M7 20H2V18C2 16.3431 3.34315 15 5 15C5.95561 15 6.80686 15.4468 7.35625 16.1429M7 20V18C7 17.3438 7.12642 16.717 7.35625 16.1429M7.35625 16.1429C8.0935 14.301 9.89482 13 12 13C14.1052 13 15.9065 14.301 16.6438 16.1429M15 7C15 8.65685 13.6569 10 12 10C10.3431 10 9 8.65685 9 7C9 5.34315 10.3431 4 12 4C13.6569 4 15 5.34315 15 7ZM21 10C21 11.1046 20.1046 12 19 12C17.8954 12 17 11.1046 17 10C17 8.89543 17.8954 8 19 8C20.1046 8 21 8.89543 21 10ZM7 10C7 11.1046 6.10457 12 5 12C3.89543 12 3 11.1046 3 10C3 8.89543 3.89543 8 5 8C6.10457 8 7 8.89543 7 10Z"
+                                stroke="url(#gradient1)" stroke-width="2" />
+                            <defs>
+                                <linearGradient id="gradient1" x1="2" y1="4" x2="22" y2="20">
+                                    <stop offset="0%" stop-color="#00D9FF" />
+                                    <stop offset="100%" stop-color="#0EA5E9" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Community Management</h3>
+                    <p class="service-description">Gestión profesional de redes sociales. Creamos contenido que conecta
+                        y comunidades que crecen.</p>
+                    <ul class="service-features">
+                        <li>Estrategia de contenido</li>
+                        <li>Gestión de redes sociales</li>
+                        <li>Análisis y reportes</li>
+                    </ul>
+                    <a href="https://wa.me/584123668513?text=Hola,%20quiero%20más%20información%20sobre%20Community%20Management"
+                        class="btn-service-whatsapp" target="_blank" rel="noopener noreferrer">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"
+                                fill="currentColor" />
+                        </svg>
+                        Más información
+                    </a>
+                </div>
+
+                <div class="service-card featured">
+                    <div class="featured-badge">Popular</div>
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M9.66347 17H14.3364M12 3V4M18.3641 5.63604L17.6571 6.34315M21 12H20M4 12H3M6.34315 6.34315L5.63604 5.63604M8.46447 15.5355C6.51184 13.5829 6.51184 10.4171 8.46447 8.46447C10.4171 6.51184 13.5829 6.51184 15.5355 8.46447C17.4882 10.4171 17.4882 13.5829 15.5355 15.5355L14.9884 16.0826C14.3555 16.7155 14 17.5739 14 18.469V19C14 20.1046 13.1046 21 12 21C10.8954 21 10 20.1046 10 19V18.469C10 17.5739 9.64446 16.7155 9.01157 16.0826L8.46447 15.5355Z"
+                                stroke="url(#gradient2)" stroke-width="2" />
+                            <defs>
+                                <linearGradient id="gradient2" x1="3" y1="3" x2="21" y2="21">
+                                    <stop offset="0%" stop-color="#00D9FF" />
+                                    <stop offset="100%" stop-color="#0EA5E9" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Branding & Diseño</h3>
+                    <p class="service-description">Creamos identidades visuales memorables. Desde el logo hasta la
+                        experiencia completa de marca.</p>
+                    <ul class="service-features">
+                        <li>Identidad corporativa</li>
+                        <li>Diseño UI/UX</li>
+                        <li>Material gráfico</li>
+                    </ul>
+                    <a href="https://wa.me/584123668513?text=Hola,%20quiero%20más%20información%20sobre%20Branding%20y%20Diseño"
+                        class="btn-service-whatsapp" target="_blank" rel="noopener noreferrer">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"
+                                fill="currentColor" />
+                        </svg>
+                        Más información
+                    </a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+                            <path d="M10 20L14 4M18 8L22 12L18 16M6 16L2 12L6 8" stroke="url(#gradient3)"
+                                stroke-width="2" />
+                            <defs>
+                                <linearGradient id="gradient3" x1="2" y1="4" x2="22" y2="20">
+                                    <stop offset="0%" stop-color="#00D9FF" />
+                                    <stop offset="100%" stop-color="#0EA5E9" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">Desarrollo de Software</h3>
+                    <p class="service-description">Aplicaciones web y móviles a medida. Tecnología de vanguardia para
+                        soluciones escalables.</p>
+                    <ul class="service-features">
+                        <li>Aplicaciones web y móviles</li>
+                        <li>Sistemas personalizados</li>
+                        <li>APIs y microservicios</li>
+                    </ul>
+                    <a href="https://wa.me/584123668513?text=Hola,%20quiero%20más%20información%20sobre%20Desarrollo%20de%20Software"
+                        class="btn-service-whatsapp" target="_blank" rel="noopener noreferrer">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"
+                                fill="currentColor" />
+                        </svg>
+                        Más información
+                    </a>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="40" height="40" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M12 6V4M12 6C10.8954 6 10 6.89543 10 8C10 9.10457 10.8954 10 12 10M12 6C13.1046 6 14 6.89543 14 8C14 9.10457 13.1046 10 12 10M6 18C6 15.7909 7.79086 14 10 14H14C16.2091 14 18 15.7909 18 18V20H6V18ZM12 10V12M15 3H9C7.89543 3 7 3.89543 7 5V7H17V5C17 3.89543 16.1046 3 15 3Z"
+                                stroke="url(#gradient4)" stroke-width="2" />
+                            <defs>
+                                <linearGradient id="gradient4" x1="6" y1="3" x2="18" y2="20">
+                                    <stop offset="0%" stop-color="#00D9FF" />
+                                    <stop offset="100%" stop-color="#0EA5E9" />
+                                </linearGradient>
+                            </defs>
+                        </svg>
+                    </div>
+                    <h3 class="service-title">CRM & Automatizaciones</h3>
+                    <p class="service-description">Optimiza procesos con automatizaciones inteligentes. CRM
+                        personalizado para gestionar clientes.</p>
+                    <ul class="service-features">
+                        <li>CRM personalizado</li>
+                        <li>Automatización de procesos</li>
+                        <li>Integraciones</li>
+                    </ul>
+                    <a href="https://wa.me/584123668513?text=Hola,%20quiero%20más%20información%20sobre%20CRM%20y%20Automatizaciones"
+                        class="btn-service-whatsapp" target="_blank" rel="noopener noreferrer">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"
+                                fill="currentColor" />
+                        </svg>
+                        Más información
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="features" id="features">
+        <div class="container">
+            <div class="features-content">
+                <div class="features-left">
+                    <span class="section-badge">¿Por qué Vibes Agency?</span>
+                    <h2 class="section-title">Tu socio estratégico en <span class="gradient-text">transformación
+                            digital</span></h2>
+                    <div class="feature-list">
+                        <div class="feature-item">
+                            <div class="feature-icon-wrapper">
+                                <div class="feature-icon"><i data-lucide="sparkles" class="lucide-icon"></i></div>
+                            </div>
+                            <div class="feature-content">
+                                <h3>Enfoque 360°</h3>
+                                <p>Combinamos marketing, diseño y tecnología para crear soluciones completas que
+                                    realmente funcionan.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon-wrapper">
+                                <div class="feature-icon"><i data-lucide="target" class="lucide-icon"></i></div>
+                            </div>
+                            <div class="feature-content">
+                                <h3>Resultados medibles</h3>
+                                <p>Cada proyecto incluye métricas claras y reportes detallados para medir el ROI de tu
+                                    inversión.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon-wrapper">
+                                <div class="feature-icon"><i data-lucide="zap" class="lucide-icon"></i></div>
+                            </div>
+                            <div class="feature-content">
+                                <h3>Agilidad y rapidez</h3>
+                                <p>Metodologías ágiles que nos permiten entregar valor rápidamente y adaptarnos a tus
+                                    necesidades.</p>
+                            </div>
+                        </div>
+                        <div class="feature-item">
+                            <div class="feature-icon-wrapper">
+                                <div class="feature-icon"><i data-lucide="handshake" class="lucide-icon"></i></div>
+                            </div>
+                            <div class="feature-content">
+                                <h3>Soporte continuo</h3>
+                                <p>No terminamos al entregar. Te acompañamos con soporte, mantenimiento y mejoras
+                                    continuas.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="features-right">
+                    <div class="stats-card">
+                        <div class="stats-grid">
+                            <div class="stat-box">
+                                <div class="stat-icon"><i data-lucide="trending-up" class="lucide-icon"></i></div>
+                                <div class="stat-value">350%</div>
+                                <div class="stat-description">Promedio de crecimiento</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-icon"><i data-lucide="zap" class="lucide-icon"></i></div>
+                                <div class="stat-value">2x</div>
+                                <div class="stat-description">Más rápido</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-icon"><i data-lucide="briefcase" class="lucide-icon"></i></div>
+                                <div class="stat-value">50+</div>
+                                <div class="stat-description">Clientes satisfechos</div>
+                            </div>
+                            <div class="stat-box">
+                                <div class="stat-icon"><i data-lucide="trophy" class="lucide-icon"></i></div>
+                                <div class="stat-value">100%</div>
+                                <div class="stat-description">Proyectos a tiempo</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">Testimonios</span>
+                <h2 class="section-title">Lo que dicen <span class="gradient-text">nuestros clientes</span></h2>
+                <p class="section-description">
+                    La confianza de nuestros clientes es nuestro mayor logro.
+                </p>
+            </div>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i data-lucide="star" class="star-icon filled"></i>
+                        <i data-lucide="star" class="star-icon filled"></i>
+                        <i data-lucide="star" class="star-icon filled"></i>
+                        <i data-lucide="star" class="star-icon filled"></i>
+                        <i data-lucide="star" class="star-icon filled"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Vibes Agency transformó completamente nuestra presencia digital. El equipo es profesional,
+                        creativo y siempre está disponible. Nuestras ventas aumentaron un 200% en 6 meses."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i data-lucide="user" class="lucide-icon"></i>
+                        </div>
+                        <div class="author-info">
+                            <div class="author-name">María Rodríguez</div>
+                            <div class="author-position">CEO, TechStart Solutions</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i data-lucide="star" class="star-icon filled"></i>
+                        <i data-lucide="star" class="star-icon filled"></i>
+                        <i data-lucide="star" class="star-icon filled"></i>
+                        <i data-lucide="star" class="star-icon filled"></i>
+                        <i data-lucide="star" class="star-icon filled"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "El desarrollo de nuestra aplicación fue impecable. Entregaron a tiempo, el código es limpio
+                        y el soporte post-lanzamiento ha sido excelente. Totalmente recomendados."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i data-lucide="user" class="lucide-icon"></i>
+                        </div>
+                        <div class="author-info">
+                            <div class="author-name">Carlos Méndez</div>
+                            <div class="author-position">Founder, FitLife App</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        <i data-lucide="star" class="star-icon filled"></i>
+                        <i data-lucide="star" class="star-icon filled"></i>
+                        <i data-lucide="star" class="star-icon filled"></i>
+                        <i data-lucide="star" class="star-icon filled"></i>
+                        <i data-lucide="star" class="star-icon filled"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "El branding que crearon para nuestra marca es espectacular. Capturaron perfectamente nuestra
+                        visión y la llevaron a un nivel que no imaginábamos posible."
+                    </p>
+                    <div class="testimonial-author">
+                        <div class="author-avatar">
+                            <i data-lucide="user" class="lucide-icon"></i>
+                        </div>
+                        <div class="author-info">
+                            <div class="author-name">Ana Martínez</div>
+                            <div class="author-position">Directora, Bella Vida Spa</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-badge">FAQ</span>
+                <h2 class="section-title">Preguntas <span class="gradient-text">frecuentes</span></h2>
+                <p class="section-description">
+                    Resolvemos tus dudas más comunes sobre nuestros servicios.
+                </p>
+            </div>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Cuánto tiempo toma desarrollar un proyecto?</span>
+                        <i data-lucide="chevron-down" class="faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>El tiempo varía según la complejidad del proyecto. Un sitio web básico puede tomar 2-3
+                            semanas,
+                            mientras que una aplicación personalizada puede requerir 2-4 meses. Siempre proporcionamos
+                            un
+                            cronograma detallado al inicio del proyecto.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Ofrecen mantenimiento después de la entrega?</span>
+                        <i data-lucide="chevron-down" class="faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Sí, ofrecemos planes de mantenimiento mensuales que incluyen actualizaciones, corrección de
+                            bugs,
+                            soporte técnico y mejoras continuas para asegurar que tu solución siempre esté optimizada.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Trabajan con empresas fuera de Venezuela?</span>
+                        <i data-lucide="chevron-down" class="faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>¡Por supuesto! Trabajamos con clientes de toda Latinoamérica y el mundo. Nuestra comunicación
+                            es 100% remota y utilizamos las mejores herramientas de colaboración para mantener todo
+                            organizado.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Cuáles son las formas de pago?</span>
+                        <i data-lucide="chevron-down" class="faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Aceptamos transferencias bancarias, PayPal, Zelle, pagos en criptomonedas y pago móvil.
+                            Trabajamos con un sistema de pagos por hitos para proyectos grandes (50% inicio, 50%
+                            entrega).</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Qué incluye el servicio de community management?</span>
+                        <i data-lucide="chevron-down" class="faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Incluye estrategia de contenido, creación y diseño de publicaciones, programación, gestión de
+                            comunidad, respuesta a mensajes, análisis de métricas y reportes mensuales. Todo
+                            personalizado
+                            para tu marca.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>¿Necesito tener conocimientos técnicos para trabajar con ustedes?</span>
+                        <i data-lucide="chevron-down" class="faq-icon"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>No, para nada. Nos encargamos de todo el proceso técnico y te explicamos cada paso de forma
+                            simple y clara. Nuestro objetivo es que te enfoques en tu negocio mientras nosotros
+                            manejamos
+                            la parte digital.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="cta-section" id="contact">
+
+        <div class="cta-background">
+            <div class="gradient-orb orb-4"></div>
+            <div class="gradient-orb orb-5"></div>
+        </div>
+        <div class="container">
+            <div class="cta-content">
+                <h2 class="cta-title">¿Listo para llevar tu negocio al siguiente nivel?</h2>
+                <p class="cta-description">Agenda una consultoría gratuita y descubre cómo podemos ayudarte a alcanzar
+                    tus objetivos digitales.</p>
+                <div class="cta-buttons">
+                    <a href="mailto:hello@vibesagency.com" class="btn btn-primary btn-large">
+                        Comenzar ahora
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 12H19M19 12L12 5M19 12L12 19" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                    <a href="#services" class="btn btn-secondary btn-large">Ver más servicios</a>
+                </div>
+                <div class="cta-features">
+                    <div class="cta-feature">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 13L9 17L19 7" stroke="#00D9FF" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        <span>Consultoría gratuita</span>
+                    </div>
+                    <div class="cta-feature">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 13L9 17L19 7" stroke="#00D9FF" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        <span>Sin compromiso</span>
+                    </div>
+                    <div class="cta-feature">
+                        <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                            <path d="M5 13L9 17L19 7" stroke="#00D9FF" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" />
+                        </svg>
+                        <span>Respuesta en 24h</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <img src="img/logo_graywhite-Photoroom.png" alt="Vibes Agency Logo" class="logo-img">
+                    </div>
+                    <p class="footer-tagline">Transformamos ideas en realidad digital</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor"
+                                    stroke-width="2" />
+                                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="2" />
+                                <circle cx="18" cy="6" r="1" fill="currentColor" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="LinkedIn">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M16 8C17.5913 8 19.1174 8.63214 20.2426 9.75736C21.3679 10.8826 22 12.4087 22 14V21H18V14C18 13.4696 17.7893 12.9609 17.4142 12.5858C17.0391 12.2107 16.5304 12 16 12C15.4696 12 14.9609 12.2107 14.5858 12.5858C14.2107 12.9609 14 13.4696 14 14V21H10V14C10 12.4087 10.6321 10.8826 11.7574 9.75736C12.8826 8.63214 14.4087 8 16 8Z"
+                                    stroke="currentColor" stroke-width="2" />
+                                <path d="M6 9H2V21H6V9Z" stroke="currentColor" stroke-width="2" />
+                                <circle cx="4" cy="4" r="2" stroke="currentColor" stroke-width="2" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                                <path
+                                    d="M23 3C22.0424 3.67548 20.9821 4.19211 19.86 4.53C19.2577 3.83751 18.4573 3.34669 17.567 3.12393C16.6767 2.90116 15.7395 2.95718 14.8821 3.28445C14.0247 3.61173 13.2884 4.1944 12.773 4.95372C12.2575 5.71303 11.9877 6.61234 12 7.53V8.53C10.2426 8.57557 8.50127 8.18581 6.93101 7.39545C5.36074 6.60508 4.01032 5.43864 3 4C3 4 -1 13 8 17C5.94053 18.398 3.48716 19.0989 1 19C10 24 21 19 21 7.5C20.9991 7.22145 20.9723 6.94359 20.92 6.67C21.9406 5.66349 22.6608 4.39271 23 3Z"
+                                    stroke="currentColor" stroke-width="2" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h4>Servicios</h4>
+                        <a href="#services">Community Management</a>
+                        <a href="#services">Branding & Diseño</a>
+                        <a href="#services">Desarrollo Web</a>
+                        <a href="#services">Automatizaciones</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Compañía</h4>
+                        <a href="#features">Sobre nosotros</a>
+                        <a href="#contact">Contacto</a>
+                    </div>
+                    <div class="footer-column">
+                        <h4>Contacto</h4>
+                        <a href="mailto:hello@vibesagency.com">hello@vibesagency.com</a>
+                        <a href="tel:+1234567890">+1 (234) 567-890</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Vibes Agency. Todos los derechos reservados.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacidad</a>
+                    <a href="#">Términos</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/584123668513?text=Hola,%20quiero%20información%20sobre%20sus%20servicios"
+        class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Contactar por WhatsApp">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none">
+            <path
+                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"
+                fill="currentColor" />
+        </svg>
+    </a>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
