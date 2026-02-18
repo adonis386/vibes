@@ -71,6 +71,24 @@ serviceCards.forEach((card, index) => {
     observer.observe(card);
 });
 
+// Observe pricing cards
+const pricingCards = document.querySelectorAll('.pricing-card');
+pricingCards.forEach((card, index) => {
+    card.style.opacity = '0';
+    card.style.transform = 'translateY(30px)';
+    card.style.transition = `all 0.6s ease-out ${index * 0.15}s`;
+    observer.observe(card);
+});
+
+// Observe sector cards
+const sectorCards = document.querySelectorAll('.sector-card');
+sectorCards.forEach((card, index) => {
+    card.style.opacity = '0';
+    card.style.transform = 'translateY(30px)';
+    card.style.transition = `all 0.6s ease-out ${index * 0.15}s`;
+    observer.observe(card);
+});
+
 // Observe feature items
 const featureItems = document.querySelectorAll('.feature-item');
 featureItems.forEach((item, index) => {
@@ -318,4 +336,33 @@ const statValueObserver = new IntersectionObserver((entries) => {
 
 allStatValues.forEach(stat => {
     statValueObserver.observe(stat);
+});
+
+// Portfolio: Lazy-load iframes on hover (hybrid approach)
+const portfolioCards = document.querySelectorAll('.portfolio-card');
+portfolioCards.forEach((card, index) => {
+    let iframeLoaded = false;
+    const iframe = card.querySelector('.preview-iframe');
+
+    // Animate cards on scroll
+    card.style.opacity = '0';
+    card.style.transform = 'translateY(30px)';
+    card.style.transition = `all 0.6s ease-out ${index * 0.15}s`;
+    observer.observe(card);
+
+    // Load iframe only on first hover (saves bandwidth)
+    card.addEventListener('mouseenter', () => {
+        if (!iframeLoaded && iframe && iframe.dataset.src) {
+            iframe.src = iframe.dataset.src;
+            iframeLoaded = true;
+        }
+    });
+
+    // Click on the card (not on the visit button) opens the site
+    card.addEventListener('click', (e) => {
+        if (!e.target.closest('.preview-visit')) {
+            const url = card.dataset.url;
+            if (url) window.open(url, '_blank');
+        }
+    });
 });
